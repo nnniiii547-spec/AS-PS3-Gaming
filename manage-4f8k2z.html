@@ -42,6 +42,19 @@
   </section>
 
   <section class="section">
+    <h2>النشر المباشر على GitHub</h2>
+    <p class="sub">انشر تعديلات اللوحة (الألعاب والتطبيقات والإعدادات والأغلفة المرفوعة) مباشرةً إلى مستودع <span dir="ltr">AS-PS3-Gaming</span> على GitHub فتظهر للجميع على المدونة والموقع. تحتاج توكن GitHub بصلاحية <span dir="ltr">Contents: Read and write</span> لهذا المستودع فقط — يُحفظ في متصفحك فقط ولا يُرسل إلا إلى GitHub.</p>
+    <div class="panel">
+      <label class="field"><span>GitHub Token</span>
+        <input id="gh-token" type="password" dir="ltr" placeholder="github_pat_..." autocomplete="off">
+      </label>
+      <p class="hint">إنشاء التوكن: GitHub ← Settings ← Developer settings ← Personal access tokens ← Fine-grained tokens ← Generate new token ← Repository access: مستودع AS-PS3-Gaming فقط ← Permissions ← Contents: Read and write.</p>
+      <button class="btn primary" id="publish-btn" type="button">نشر التعديلات على GitHub الآن</button>
+      <span class="note ok" id="publish-msg" hidden style="margin-inline-start:10px"></span>
+    </div>
+  </section>
+
+  <section class="section">
     <h2>إضافة / تعديل لعبة أو تطبيق</h2>
     <p class="sub">اختر نوع العنصر (لعبة أو تطبيق)، واملأ الاسم والنوع والوصف وروابط التحميل ورابط فيديو طريقة التحميل إن وُجد وصورة الغلاف. الروابط تُكتب بسطر لكل رابط بصيغة: <span dir="ltr">الاسم | الرابط | الحجم | المضيف</span> — مثال:<br>
       <span dir="ltr">MediaFire | https://www.mediafire.com/file/xxx | 18 GB | MediaFire</span></p>
@@ -108,7 +121,7 @@
       <button class="btn ghost" id="reset-btn" type="button">استرجاع الافتراضي</button>
     </div>
     <div class="note" style="margin-top:16px">
-      <b>للنشر الدائم:</b> بعد أي تعديل اضغط «تصدير data.js جاهز للنشر»، ثم استبدل ملف
+      <b>للنشر الدائم:</b> اضغط «نشر التعديلات على GitHub الآن» في قسم النشر المباشر بالأعلى (يحتاج توكن). أو يدويًا: اضغط «تصدير data.js جاهز للنشر»، ثم استبدل ملف
       <span dir="ltr">js/data.js</span> في مجلد المشروع بالملف المصدّر (يشمل الألعاب والتطبيقات والفيديوهات وإعدادات الديسكورد والأغلفة المرفوعة).
       عندها سيرى كل زائر نفس البيانات. تصدير <span dir="ltr">games.json / apps.json</span> منفصل للنسخ الاحتياطي أو الاستيراد لاحقًا.
     </div>

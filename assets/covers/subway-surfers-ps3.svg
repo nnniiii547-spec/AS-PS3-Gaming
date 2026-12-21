@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450" role="img" aria-label="Subway Surfers">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="hsl(45,72%,42%)"/>
+      <stop offset="0.55" stop-color="hsl(90,75%,22%)"/>
+      <stop offset="1" stop-color="hsl(140,70%,12%)"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#g)"/>
+  <circle cx="423" cy="207" r="6" fill="white" opacity="0.18"/><circle cx="31" cy="154" r="4" fill="white" opacity="0.18"/><circle cx="344" cy="431" r="3" fill="white" opacity="0.18"/><circle cx="257" cy="320" r="2" fill="white" opacity="0.18"/><circle cx="480" cy="424" r="4" fill="white" opacity="0.18"/><circle cx="439" cy="211" r="2" fill="white" opacity="0.18"/><circle cx="221" cy="256" r="5" fill="white" opacity="0.18"/><circle cx="499" cy="287" r="7" fill="white" opacity="0.18"/><circle cx="220" cy="314" r="5" fill="white" opacity="0.18"/><circle cx="488" cy="128" r="3" fill="white" opacity="0.18"/><circle cx="22" cy="290" r="5" fill="white" opacity="0.18"/><circle cx="181" cy="321" r="7" fill="white" opacity="0.18"/><circle cx="282" cy="178" r="6" fill="white" opacity="0.18"/><circle cx="391" cy="141" r="6" fill="white" opacity="0.18"/><circle cx="107" cy="388" r="4" fill="white" opacity="0.18"/><circle cx="371" cy="329" r="7" fill="white" opacity="0.18"/><circle cx="448" cy="437" r="6" fill="white" opacity="0.18"/><circle cx="529" cy="449" r="4" fill="white" opacity="0.18"/><circle cx="385" cy="239" r="2" fill="white" opacity="0.18"/><circle cx="166" cy="94" r="5" fill="white" opacity="0.18"/><circle cx="66" cy="17" r="6" fill="white" opacity="0.18"/><circle cx="120" cy="268" r="5" fill="white" opacity="0.18"/><circle cx="457" cy="56" r="6" fill="white" opacity="0.18"/><circle cx="14" cy="430" r="3" fill="white" opacity="0.18"/><circle cx="245" cy="173" r="5" fill="white" opacity="0.18"/><circle cx="89" cy="232" r="3" fill="white" opacity="0.18"/><ellipse cx="480" cy="330" rx="260" ry="90" fill="black" opacity="0.18"/>
+  <text x="515" y="325" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="215" font-weight="900" fill="white" opacity="0.08" transform="rotate(-12 515 325)">SS</text>
+  <text x="300" y="40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="5" fill="white" opacity="0.85">AS PS3 GAMING</text>
+    <text x="300" y="236" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="56" font-weight="900" fill="white">Subway Surfers</text>
+    <text x="300" y="336" text-anchor="middle" font-family="Tahoma, Arial, sans-serif" font-size="24" fill="#dbeafe" opacity="0.9">سوبوي سارفز على PS3</text>
+  <rect y="386" width="600" height="64" fill="black" opacity="0.38"/>
+  <text x="300" y="427" text-anchor="middle" font-family="Tahoma, Arial, sans-serif" font-size="23" font-weight="700" fill="white">منصات  •  PS3</text>
+</svg>

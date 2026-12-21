@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450" role="img" aria-label="Roblox (Better16)">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="hsl(210,72%,42%)"/>
+      <stop offset="0.55" stop-color="hsl(255,75%,22%)"/>
+      <stop offset="1" stop-color="hsl(305,70%,12%)"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#g)"/>
+  <circle cx="320" cy="36" r="69" fill="white" opacity="0.07"/><circle cx="459" cy="189" r="128" fill="white" opacity="0.07"/><circle cx="325" cy="389" r="115" fill="white" opacity="0.07"/><circle cx="234" cy="235" r="121" fill="white" opacity="0.07"/><circle cx="461" cy="182" r="128" fill="white" opacity="0.07"/>
+  <text x="515" y="325" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="215" font-weight="900" fill="white" opacity="0.08" transform="rotate(-12 515 325)">R(</text>
+  <text x="300" y="40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="5" fill="white" opacity="0.85">AS PS3 GAMING</text>
+    <text x="300" y="207" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="900" fill="white">Roblox</text>
+    <text x="300" y="259" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="900" fill="white">(Better16)</text>
+    <text x="300" y="345" text-anchor="middle" font-family="Tahoma, Arial, sans-serif" font-size="24" fill="#dbeafe" opacity="0.9">روبلوكس على PS3 في 2026</text>
+  <rect y="386" width="600" height="64" fill="black" opacity="0.38"/>
+  <text x="300" y="427" text-anchor="middle" font-family="Tahoma, Arial, sans-serif" font-size="23" font-weight="700" fill="white">منصات  •  PS3</text>
+</svg>

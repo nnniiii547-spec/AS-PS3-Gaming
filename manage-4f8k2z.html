@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>لوحة التحكم — AS PS3 Gaming</title>
+<link rel="icon" type="image/jpeg" href="assets/channel-avatar.jpg">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="index.html">
+      <img class="logo-mark" src="assets/channel-avatar.jpg" alt="AS PS3 Gaming">
+      <span><span dir="ltr">AS PS3 Gaming</span><small>لوحة التحكم — إدارة الألعاب والروابط</small></span>
+    </a>
+    <nav class="nav-links">
+      <a href="index.html">الموقع</a>
+      <a href="index.html#games">الألعاب</a>
+      <a href="index.html#request">طلب لعبة</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="section">
+    <h2>إعدادات الديسكورد</h2>
+    <p class="sub">رابط الديسكورد يظهر في كل أزرار «انضم إلى الديسكورد» ونموذج الطلب. يُحفظ هنا في متصفحك (localStorage) — للنشر الدائم انسخه أيضًا في <span dir="ltr">js/data.js</span>.</p>
+    <div class="panel">
+      <div class="row-form">
+        <label class="field"><span>رابط دعوة الديسكورد</span>
+          <input id="cfg-discord" dir="ltr" placeholder="https://discord.gg/xxxxxx">
+        </label>
+        <label class="field"><span>Webhook قناة الطلبات (اختياري)</span>
+          <input id="cfg-webhook" dir="ltr" placeholder="https://discord.com/api/webhooks/...">
+        </label>
+      </div>
+      <p class="hint">Webhook: افتح إعدادات قناة الطلبات في ديسكورد ← التكاملات ← Webhooks ← رابط جديد. بوضعه سيصل كل طلب تلقائيًا إلى القناة إضافةً إلى فتح الديسكورد للزائر.</p>
+      <button class="btn primary" id="cfg-save" type="button">حفظ إعدادات الديسكورد</button>
+      <span class="note ok" id="cfg-msg" hidden style="margin-inline-start:10px"></span>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>إضافة / تعديل لعبة أو تطبيق</h2>
+    <p class="sub">اختر نوع العنصر (لعبة أو تطبيق)، واملأ الاسم والنوع والوصف وروابط التحميل ورابط فيديو طريقة التحميل إن وُجد وصورة الغلاف. الروابط تُكتب بسطر لكل رابط بصيغة: <span dir="ltr">الاسم | الرابط | الحجم | المضيف</span> — مثال:<br>
+      <span dir="ltr">MediaFire | https://www.mediafire.com/file/xxx | 18 GB | MediaFire</span></p>
+    <div class="panel">
+      <form id="game-form" novalidate>
+        <input type="hidden" id="f-id">
+        <div class="row-form">
+          <label class="field"><span>نوع العنصر *</span>
+            <select id="f-kind"><option value="game">لعبة</option><option value="app">تطبيق / محاكي</option></select>
+          </label>
+          <label class="field"><span>الاسم بالإنجليزي *</span><input id="f-title" dir="ltr" required placeholder="The Last of Us"></label>
+          <label class="field"><span>الاسم بالعربي</span><input id="f-titleAr" placeholder="آخرنا"></label>
+          <label class="field"><span>النوع *</span>
+            <input id="f-genre" list="genres-list" required placeholder="أكشن ومغامرات">
+            <datalist id="genres-list"></datalist>
+          </label>
+          <label class="field"><span>سنة الإصدار</span><input id="f-year" type="number" min="2006" max="2017" placeholder="2013"></label>
+          <label class="field"><span>الحجم التقريبي</span><input id="f-size" placeholder="~18 GB"></label>
+          <label class="field"><span>المنطقة</span>
+            <select id="f-region"><option>EU</option><option>US</option><option>JP</option><option>ALL</option></select>
+          </label>
+          <label class="field"><span>عدد اللاعبين</span><input id="f-players" placeholder="1"></label>
+          <label class="field"><span>صورة الغلاف (مسار أو رابط صورة)</span><input id="f-cover" dir="ltr" placeholder="assets/covers/game-id.jpg"></label>
+          <label class="field"><span>أو ارفع صورة الغلاف من جهازك</span>
+            <input id="f-cover-file" type="file" accept="image/*">
+            <img id="f-cover-preview" alt="معاينة الغلاف" hidden style="margin-top:10px;max-width:190px;border-radius:12px;border:1px solid var(--line)">
+            <button class="btn ghost small" id="f-cover-remove" type="button" hidden style="margin-top:8px">إزالة الصورة</button>
+          </label>
+          <label class="field"><span>لون الغلاف (درجة)</span><input id="f-hue" type="range" min="0" max="360" value="210"></label>
+        </div>
+        <label class="field"><span>الوصف بالعربي</span><textarea id="f-desc" rows="3"></textarea></label>
+        <label class="field"><span>روابط التحميل (سطر لكل رابط)</span><textarea id="f-links" rows="4" dir="ltr" style="text-align:left" placeholder="MediaFire | https://... | 18 GB | MediaFire"></textarea></label>
+        <label class="field"><span>رابط فيديو طريقة التحميل — يوتيوب (اختياري، يظهر فقط إن وُجد)</span><input id="f-video" dir="ltr" placeholder="https://www.youtube.com/watch?v=..."></label>
+        <p class="note err" id="f-error" hidden></p>
+        <div style="display:flex;gap:10px;flex-wrap:wrap">
+          <button class="btn primary" type="submit">حفظ العنصر</button>
+          <button class="btn ghost" type="button" id="f-reset">عنصر جديد</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>العناصر الحالية (<span id="games-count">0</span>)</h2>
+    <p class="sub">التعديلات تُحفظ في متصفحك فورًا وتظهر في الموقع. للنشر الدائم (ليراها كل زائر) صدّر <span dir="ltr">data.js</span> الجاهز بالأسفل واستبدل به ملف <span dir="ltr">js/data.js</span> في مجلد المشروع.</p>
+    <div class="panel" style="overflow:auto">
+      <div style="margin-bottom:12px">
+        <label class="hint">عرض:
+          <select id="list-filter" style="background:#0b1425;color:var(--text);border:1px solid var(--line);border-radius:10px;padding:8px 10px;font-family:inherit">
+            <option value="all">الكل</option><option value="game">الألعاب فقط</option><option value="app">التطبيقات فقط</option>
+          </select>
+        </label>
+      </div>
+      <table class="admin-table">
+        <thead><tr><th>الاسم</th><th>القسم</th><th>النوع</th><th>الروابط</th><th>إجراءات</th></tr></thead>
+        <tbody id="games-tbody"></tbody>
+      </table>
+    </div>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:18px">
+      <button class="btn primary" id="export-datajs-btn" type="button">تصدير data.js جاهز للنشر</button>
+      <button class="btn" id="export-btn" type="button">تصدير games.json</button>
+      <button class="btn" id="export-apps-btn" type="button">تصدير apps.json</button>
+      <label class="btn" style="cursor:pointer">استيراد JSON<input type="file" id="import-file" accept=".json,application/json" hidden></label>
+      <button class="btn ghost" id="reset-btn" type="button">استرجاع الافتراضي</button>
+    </div>
+    <div class="note" style="margin-top:16px">
+      <b>للنشر الدائم:</b> بعد أي تعديل اضغط «تصدير data.js جاهز للنشر»، ثم استبدل ملف
+      <span dir="ltr">js/data.js</span> في مجلد المشروع بالملف المصدّر (يشمل الألعاب والتطبيقات والفيديوهات وإعدادات الديسكورد والأغلفة المرفوعة).
+      عندها سيرى كل زائر نفس البيانات. تصدير <span dir="ltr">games.json / apps.json</span> منفصل للنسخ الاحتياطي أو الاستيراد لاحقًا.
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap"><span><b dir="ltr" style="color:var(--text)">AS PS3 Gaming</b> — لوحة تحكم محلية.</span>
+    <nav><a href="index.html">الموقع الرئيسي</a></nav>
+  </div>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>

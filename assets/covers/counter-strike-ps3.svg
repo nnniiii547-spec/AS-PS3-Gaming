@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450" role="img" aria-label="Counter-Strike 1.6 — PS3 Edition">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="hsl(170,72%,42%)"/>
+      <stop offset="0.55" stop-color="hsl(215,75%,22%)"/>
+      <stop offset="1" stop-color="hsl(265,70%,12%)"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#g)"/>
+  <rect x="350" y="-60" width="40" height="580" fill="white" opacity="0.06" transform="rotate(18 300 225)"/><rect x="267" y="-60" width="34" height="580" fill="white" opacity="0.06" transform="rotate(18 300 225)"/><rect x="581" y="-60" width="34" height="580" fill="white" opacity="0.06" transform="rotate(18 300 225)"/><rect x="177" y="-60" width="26" height="580" fill="white" opacity="0.06" transform="rotate(18 300 225)"/><rect x="207" y="-60" width="14" height="580" fill="white" opacity="0.06" transform="rotate(18 300 225)"/><rect x="228" y="-60" width="31" height="580" fill="white" opacity="0.06" transform="rotate(18 300 225)"/>
+  <text x="515" y="325" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="215" font-weight="900" fill="white" opacity="0.08" transform="rotate(-12 515 325)">C1</text>
+  <text x="300" y="40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="5" fill="white" opacity="0.85">AS PS3 GAMING</text>
+    <text x="300" y="187" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="900" fill="white">Counter- Strike</text>
+    <text x="300" y="232" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="900" fill="white">1.6 — PS3</text>
+    <text x="300" y="277" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="900" fill="white">Edition</text>
+    <text x="300" y="356" text-anchor="middle" font-family="Tahoma, Arial, sans-serif" font-size="24" fill="#dbeafe" opacity="0.9">كاونتر سترايك 1.6 على PS3</text>
+  <rect y="386" width="600" height="64" fill="black" opacity="0.38"/>
+  <text x="300" y="427" text-anchor="middle" font-family="Tahoma, Arial, sans-serif" font-size="23" font-weight="700" fill="white">شوتر  •  PS3</text>
+</svg>

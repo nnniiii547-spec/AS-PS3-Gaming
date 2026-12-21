@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#070b14">
+<meta name="description" content="AS PS3 Gaming — كتالوج ألعاب PlayStation 3 مع روابط التحميل وطلب الألعاب عبر ديسكورد.">
+<title>AS PS3 Gaming — ألعاب PS3</title>
+<link rel="icon" type="image/jpeg" href="assets/channel-avatar.jpg">
+<link rel="apple-touch-icon" href="assets/channel-avatar.jpg">
+<meta property="og:image" content="assets/channel-avatar.jpg">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#home">
+      <img class="logo-mark" src="assets/channel-avatar.jpg" alt="AS PS3 Gaming">
+      <span><span dir="ltr">AS PS3 Gaming</span><small>مكتبة ألعاب بلايستيشن 3</small></span>
+    </a>
+    <nav class="nav-links">
+      <a href="#games">الألعاب</a>
+      <a href="#apps">التطبيقات والمحاكيات</a>
+      <a href="#request">طلب لعبة</a>
+      <a href="#install">طريقة التحميل والتثبيت</a>
+      <a href="#faq">أسئلة شائعة</a>
+      <a class="btn-discord" href="#" data-discord-link target="_blank" rel="noopener">انضم إلى الديسكورد</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ===== خانة طلب لعبة علوية ===== -->
+<div class="wrap">
+  <div class="req-banner">
+    <div>
+      <h3>تبغى لعبة مو موجودة؟</h3>
+      <p>ادخل غرفة طلبات الألعاب في سيرفر <b dir="ltr">AS PS3 Gaming</b> بالديسكورد واكتب اسم اللعبة، وسنضيفها لك مع رابط تحميلها.</p>
+    </div>
+    <a class="btn" href="https://discord.com/channels/1576238142556610621/1581672696494821426" data-request-channel target="_blank" rel="noopener">دخول غرفة الطلبات</a>
+  </div>
+</div>
+
+<main>
+  <!-- ===== Hero ===== -->
+  <section class="hero wrap" id="home">
+    <h1>مكتبة ألعاب <span class="grad" dir="ltr">PlayStation 3</span></h1>
+    <p>تصفّح كتالوج الألعاب، ابحث عن لعبتك المفضلة، وخذ رابط التحميل مباشرة.
+       لم تجد لعبتك؟ اطلبها منا وسنضيفها — الطلب يتحوّل إلى سيرفر الديسكورد.</p>
+    <form class="hero-search" id="hero-search-form" role="search">
+      <input id="hero-search" type="search" placeholder="ابحث باسم اللعبة… مثال: GTA أو God of War" aria-label="بحث عن لعبة">
+      <button class="btn primary" type="submit">بحث</button>
+    </form>
+    <div class="stats">
+      <div class="stat"><b id="stat-games">–</b><span>لعبة في المكتبة</span></div>
+      <div class="stat"><b id="stat-genres">–</b><span>تصنيف</span></div>
+      <div class="stat"><b id="stat-favs">–</b><span>في مفضلتك</span></div>
+    </div>
+  </section>
+
+  <!-- ===== Catalog ===== -->
+  <section class="section wrap" id="games">
+    <h2>كتالوج الألعاب</h2>
+    <p class="sub">صفِّ حسب النوع أو المنطقة، وابحث بالاسم بالعربي أو الإنجليزي. اضغط «التفاصيل والتحميل» على أي لعبة لعرض روابطها.</p>
+
+    <div class="filters">
+      <div class="chips" id="genre-chips" role="tablist" aria-label="تصنيف اللعبة"></div>
+      <select id="region-filter" aria-label="المنطقة">
+        <option value="">كل المناطق</option>
+        <option value="EU">EU — أوروبا</option>
+        <option value="US">US — أمريكا</option>
+        <option value="JP">JP — اليابان</option>
+        <option value="ALL">ALL — الكل</option>
+      </select>
+      <select id="sort-select" aria-label="الترتيب">
+        <option value="default">الترتيب الافتراضي</option>
+        <option value="title">الاسم أبجديًا</option>
+        <option value="year-desc">الأحدث أولًا</option>
+        <option value="year-asc">الأقدم أولًا</option>
+      </select>
+      <label class="check"><input type="checkbox" id="favs-only"> المفضلة فقط</label>
+    </div>
+
+    <p class="results-info" id="results-info"></p>
+    <div class="grid" id="games-grid"></div>
+    <div class="empty" id="games-empty" hidden>
+      لا توجد ألعاب مطابقة لبحثك الآن.<br>
+      جرّب كلمة أخرى، أو <a href="#request">اطلب اللعبة من الديسكورد</a> وسنضيفها لك.
+    </div>
+  </section>
+
+  <!-- ===== Apps & Emulators ===== -->
+  <section class="section wrap" id="apps">
+    <h2>التطبيقات والمحاكيات</h2>
+    <p class="sub">مكتبات المتاجر والأدوات ومحاكيات الأجهزة الكلاسيكية على PS3 — كلها من منشورات قناتنا في تيليجرام مع روابط تحميلها.</p>
+    <div class="grid" id="apps-grid"></div>
+  </section>
+
+  <!-- ===== Request ===== -->
+  <section class="section wrap" id="request">
+    <h2>طلب لعبة</h2>
+    <div class="panel" style="text-align:center">
+      <h3 style="margin-top:0">اطلب لعبتك من غرفة الطلبات</h3>
+      <p class="sub" style="max-width:560px;margin:0 auto 20px">ادخل غرفة طلبات الألعاب في سيرفر <b dir="ltr">AS PS3 Gaming</b> بديسكورد واكتب اسم اللعبة التي تريدها، وسنضيفها لك مع رابط تحميلها.</p>
+      <a class="btn discord" href="https://discord.com/channels/1576238142556610621/1581672696494821426" data-request-channel target="_blank" rel="noopener" style="font-size:17px;padding:14px 30px">دخول غرفة طلبات الألعاب</a>
+    </div>
+  </section>
+
+  <!-- ===== Install ===== -->
+  <section class="section wrap" id="install">
+    <h2>طريقة التحميل والتثبيت</h2>
+    <p class="sub">خطوات عامة تنطبق على أغلب الألعاب في المكتبة. تختلف التفاصيل الدقيقة حسب اللعبة، اقرأ صفحة كل لعبة قبل التحميل.</p>
+    <div class="panel">
+      <ol class="steps">
+        <li><b>اختر اللعبة وافتح تفاصيلها</b> — اضغط «التفاصيل والتحميل» ثم اختر أحد الروابط المتاحة.</li>
+        <li><b>حمّل الملف كاملًا</b> — تأكد من اكتمال التحميل ومن تطابق الحجم المعروض في صفحة اللعبة.</li>
+        <li><b>فك الضغط</b> — أغلب الألعاب مضغوطة بصيغة ZIP أو 7z؛ فكها ببرنامج مثل 7-Zip على الكمبيوتر.</li>
+        <li><b>انقل إلى الجهاز</b> — انسخ مجلد اللعبة إلى ذاكرة USB مهيأة FAT32 أو إلى تخزين جهازك بالطريقة المعتادة لديك.</li>
+        <li><b>شغّل اللعبة</b> — أعد تشغيل الجهاز وشغّل اللعبة من قائمته. إن لم تظهر، راجع ملاحظات صفحة اللعبة أو اسألنا في الديسكورد.</li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section class="section wrap" id="faq">
+    <h2>أسئلة شائعة</h2>
+    <p class="sub">أكثر الأسئلة التي تصلنا في الديسكورد.</p>
+    <details class="faq">
+      <summary>لم أجد لعبتي في المكتبة، ماذا أفعل؟</summary>
+      <p>استخدم نموذج «طلب لعبة» أعلاه؛ سيُنسخ طلبك ويفتح لك الديسكورد. الصق الطلب في قناة طلبات الألعاب، وإذا توفرت اللعبة سنضيف رابطها إلى المكتبة ونعلمك في السيرفر.</p>
+    </details>
+    <details class="faq">
+      <summary>الرابط لا يعمل أو بطيء، ما الحل؟</summary>
+      <p>جرّب الرابط البديل إن وُجد داخل صفحة اللعبة. وإن تعطلت الروابط كلها أخبرنا في الديسكورد باسم اللعبة وسنوفّر رابطًا بديلًا.</p>
+    </details>
+    <details class="faq">
+      <summary>ما الفرق بين مناطق EU وUS وJP؟</summary>
+      <p>هي إصدارات إقليمية من نفس اللعبة. الفرق غالبًا في اللغات المضمّنة والغلاف وأحيانًا في الإضافات. اختر الإصدار الأقرب لك؛ أغلب أجهزة PS3 تشغّل كل المناطق.</p>
+    </details>
+  </section>
+
+  <!-- ===== Channels ===== -->
+  <section class="section wrap" id="channels">
+    <h2>قنواتنا</h2>
+    <p class="sub">تابع <span dir="ltr">AS PS3 Gaming</span> على كل المنصات — ألعاب وروابط جديدة أولًا بأول.</p>
+    <div class="channels-grid">
+      <div class="channel-card">
+        <span class="channel-icon" style="background:#229ED9" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.4 19 19.3c-.2 1-.8 1.2-1.6.8l-4.5-3.3-2.2 2.1c-.24.24-.45.45-.92.45l.33-4.7L18.7 7c.37-.33-.08-.51-.57-.18L7.6 13.5l-4.53-1.4c-.98-.31-1-1 .2-1.45l17.7-6.8c.82-.3 1.54.18 1.93.55Z"/></svg>
+        </span>
+        <h3>تيليجرام</h3>
+        <span class="handle" dir="ltr">@asps3gaming</span>
+        <p>قناة الألعاب الرئيسية: أحدث ألعاب PS3 وروابط التحميل والباتشات فور نشرها.</p>
+        <div class="row">
+          <a class="btn small" style="background:#229ED9;border:0;color:#fff" href="https://t.me/asps3gaming" data-telegram-link target="_blank" rel="noopener">فتح قناة تيليجرام</a>
+        </div>
+      </div>
+      <div class="channel-card">
+        <span class="channel-icon" style="background:#e62117" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 12s0-3.3-.42-4.8a2.5 2.5 0 0 0-1.76-1.77C18.25 5 12 5 12 5s-6.25 0-7.82.43A2.5 2.5 0 0 0 2.42 7.2C2 8.7 2 12 2 12s0 3.3.42 4.8c.23.86.9 1.52 1.76 1.77C5.75 19 12 19 12 19s6.25 0 7.82-.43a2.5 2.5 0 0 0 1.76-1.77C22 15.3 22 12 22 12ZM10 15.2V8.8L15.5 12 10 15.2Z"/></svg>
+        </span>
+        <h3>يوتيوب</h3>
+        <span class="handle" dir="ltr">@Asps3gaming</span>
+        <p>شروحات التثبيت وفيديوهات الألعاب وطريقة التحميل خطوة بخطوة.</p>
+        <div class="row">
+          <a class="btn youtube small" href="https://www.youtube.com/@Asps3gaming?sub_confirmation=1" data-youtube-link target="_blank" rel="noopener">الاشتراك في القناة</a>
+        </div>
+      </div>
+      <div class="channel-card">
+        <span class="channel-icon" style="background:#5865F2" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.2.4a18 18 0 0 1 1.8.9 17.6 17.6 0 0 0-15.4 0A18 18 0 0 1 3.4 3.3L3.2 3a19.7 19.7 0 0 0-4.9 1.5A20.4 20.4 0 0 0 .1 18.06a19.9 19.9 0 0 0 6.07 3.03c.49-.66.93-1.37 1.3-2.1a12.9 12.9 0 0 1-2.05-1c.17-.12.34-.25.5-.38a14.2 14.2 0 0 0 12.16 0c.16.13.33.26.5.38-.65.38-1.34.71-2.05 1 .38.73.81 1.44 1.3 2.1a19.8 19.8 0 0 0 6.07-3.03A20.3 20.3 0 0 0 20.3 4.4ZM8.7 15.3c-1.16 0-2.1-1.06-2.1-2.37S7.55 10.57 8.7 10.57s2.11 1.06 2.1 2.36c0 1.31-.94 2.37-2.1 2.37Zm6.6 0c-1.16 0-2.1-1.06-2.1-2.37s.94-2.36 2.1-2.36 2.1 1.06 2.1 2.36c0 1.31-.94 2.37-2.1 2.37Z" transform="scale(0.95) translate(0.3 0.3)"/></svg>
+        </span>
+        <h3>ديسكورد</h3>
+        <span class="handle" dir="ltr">AS PS3 Gaming</span>
+        <p>سيرفر المجتمع: طلبات الألعاب، الروابط البديلة، واللعب الأونلاين مع الأصدقاء.</p>
+        <div class="row">
+          <a class="btn discord small" href="#" data-discord-link target="_blank" rel="noopener">الانضمام للسيرفر</a>
+          <a class="btn ghost small" href="https://discord.com/channels/1576238142556610621/1581672696494821426" data-request-channel target="_blank" rel="noopener">غرفة الطلبات</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <span><b dir="ltr" style="color:var(--text)">AS PS3 Gaming</b> — مكتبة ألعاب PlayStation 3. جميع الألعاب والعلامات التجارية مملوكة لأصحابها.</span>
+    <nav>
+      <a href="#games">الألعاب</a>
+      <a href="#apps">التطبيقات</a>
+      <a href="#request">طلب لعبة</a>
+      <a href="#channels">قنواتنا</a>
+      <a href="https://t.me/asps3gaming" data-telegram-link target="_blank" rel="noopener">قناة تيليجرام</a>
+    </nav>
+  </div>
+</footer>
+
+<!-- ===== Game detail modal ===== -->
+<div class="overlay" id="game-modal" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="cover" id="modal-cover">
+      <img class="cover-img blur" id="modal-cover-blur" alt="" aria-hidden="true" hidden>
+      <img class="cover-img main" id="modal-cover-img" alt="" hidden>
+      <span class="badge" id="modal-badge"></span>
+      <span class="icon-btn" style="position:absolute;top:10px;inset-inline-end:10px;display:grid;place-items:center" id="modal-close" role="button" aria-label="إغلاق">✕</span>
+      <span class="initials" id="modal-initials" dir="ltr"></span>
+    </div>
+    <div class="modal-body">
+      <h3 id="modal-title"></h3>
+      <div class="ar" id="modal-title-ar"></div>
+      <p class="desc" id="modal-desc"></p>
+      <div class="info-grid" id="modal-info"></div>
+      <div id="modal-video"></div>
+      <div class="links">
+        <h4>روابط التحميل</h4>
+        <div id="modal-links"></div>
+        <div id="modal-nolinks"></div>
+      </div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:18px">
+        <a class="btn discord" href="https://discord.com/channels/1576238142556610621/1581672696494821426" data-request-channel target="_blank" rel="noopener">اطلب في الديسكورد</a>
+        <button class="btn ghost" id="modal-close-2" type="button">إغلاق</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== Subscribe gate (قبل التحميل) ===== -->
+<div class="overlay gate" id="sub-gate" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="sub-title" style="width:min(520px,100%)">
+    <div class="modal-body gate-box">
+      <h3 id="sub-title">يرجى الاشتراك في قناتنا</h3>
+      <p>ادعم قناة <b dir="ltr">AS PS3 Gaming</b> على يوتيوب بالاشتراك فيها أولًا،
+         وبعد الرجوع إلى هنا سيفتح رابط التحميل تلقائيًا.<br>
+         <span id="sub-game" class="hint"></span></p>
+      <div class="gate-actions">
+        <a class="btn youtube" id="sub-open" href="https://www.youtube.com/@Asps3gaming?sub_confirmation=1" target="_blank" rel="noopener">الاشتراك في قناة يوتيوب</a>
+        <a class="btn primary" id="sub-continue" href="#" target="_blank" rel="noopener" hidden>اشتركت — افتح رابط التحميل الآن</a>
+        <button class="btn ghost" id="sub-cancel" type="button">إلغاء</button>
+      </div>
+      <p class="hint" id="sub-status" style="margin-top:14px"></p>
+    </div>
+  </div>
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

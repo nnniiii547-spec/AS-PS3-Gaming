@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450" role="img" aria-label="PES 2013 Online (2026)">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="hsl(150,72%,42%)"/>
+      <stop offset="0.55" stop-color="hsl(195,75%,22%)"/>
+      <stop offset="1" stop-color="hsl(245,70%,12%)"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#g)"/>
+  <rect x="130" y="291" width="169" height="15" rx="8" fill="white" opacity="0.07" transform="rotate(-15 130 291)"/><rect x="104" y="197" width="232" height="14" rx="8" fill="white" opacity="0.07" transform="rotate(13 104 197)"/><rect x="499" y="281" width="243" height="14" rx="8" fill="white" opacity="0.07" transform="rotate(18 499 281)"/><rect x="134" y="255" width="230" height="29" rx="8" fill="white" opacity="0.07" transform="rotate(5 134 255)"/>
+  <text x="515" y="325" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="215" font-weight="900" fill="white" opacity="0.08" transform="rotate(-12 515 325)">P2</text>
+  <text x="300" y="40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="5" fill="white" opacity="0.85">AS PS3 GAMING</text>
+    <text x="300" y="207" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="900" fill="white">PES 2013 Online</text>
+    <text x="300" y="259" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="900" fill="white">(2026)</text>
+    <text x="300" y="345" text-anchor="middle" font-family="Tahoma, Arial, sans-serif" font-size="24" fill="#dbeafe" opacity="0.9">بيس 2013 أونلاين — عودة في 2026</text>
+  <rect y="386" width="600" height="64" fill="black" opacity="0.38"/>
+  <text x="300" y="427" text-anchor="middle" font-family="Tahoma, Arial, sans-serif" font-size="23" font-weight="700" fill="white">رياضة  •  2013  •  PS3</text>
+</svg>

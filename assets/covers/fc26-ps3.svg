@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450" role="img" aria-label="FC 26 (PS3)">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="hsl(120,72%,42%)"/>
+      <stop offset="0.55" stop-color="hsl(165,75%,22%)"/>
+      <stop offset="1" stop-color="hsl(215,70%,12%)"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#g)"/>
+  <rect x="109" y="96" width="99" height="29" rx="8" fill="white" opacity="0.07" transform="rotate(-16 109 96)"/><rect x="130" y="87" width="180" height="23" rx="8" fill="white" opacity="0.07" transform="rotate(-14 130 87)"/><rect x="54" y="212" width="233" height="29" rx="8" fill="white" opacity="0.07" transform="rotate(3 54 212)"/><rect x="118" y="252" width="136" height="23" rx="8" fill="white" opacity="0.07" transform="rotate(-6 118 252)"/>
+  <text x="515" y="325" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="215" font-weight="900" fill="white" opacity="0.08" transform="rotate(-12 515 325)">F2</text>
+  <text x="300" y="40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="5" fill="white" opacity="0.85">AS PS3 GAMING</text>
+    <text x="300" y="236" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="56" font-weight="900" fill="white">FC 26 (PS3)</text>
+    <text x="300" y="336" text-anchor="middle" font-family="Tahoma, Arial, sans-serif" font-size="24" fill="#dbeafe" opacity="0.9">إف سي 26 على PS3 — by Dandi</text>
+  <rect y="386" width="600" height="64" fill="black" opacity="0.38"/>
+  <text x="300" y="427" text-anchor="middle" font-family="Tahoma, Arial, sans-serif" font-size="23" font-weight="700" fill="white">رياضة  •  PS3</text>
+</svg>

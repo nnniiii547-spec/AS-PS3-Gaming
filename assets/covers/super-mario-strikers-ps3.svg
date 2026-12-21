@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450" role="img" aria-label="Super Mario Strikers">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="hsl(125,72%,42%)"/>
+      <stop offset="0.55" stop-color="hsl(170,75%,22%)"/>
+      <stop offset="1" stop-color="hsl(220,70%,12%)"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#g)"/>
+  <circle cx="203" cy="393" r="6" fill="white" opacity="0.18"/><circle cx="387" cy="252" r="4" fill="white" opacity="0.18"/><circle cx="44" cy="392" r="6" fill="white" opacity="0.18"/><circle cx="258" cy="38" r="3" fill="white" opacity="0.18"/><circle cx="248" cy="273" r="4" fill="white" opacity="0.18"/><circle cx="302" cy="38" r="3" fill="white" opacity="0.18"/><circle cx="417" cy="71" r="6" fill="white" opacity="0.18"/><circle cx="412" cy="15" r="3" fill="white" opacity="0.18"/><circle cx="421" cy="273" r="7" fill="white" opacity="0.18"/><circle cx="455" cy="319" r="7" fill="white" opacity="0.18"/><circle cx="566" cy="387" r="3" fill="white" opacity="0.18"/><circle cx="234" cy="443" r="5" fill="white" opacity="0.18"/><circle cx="242" cy="14" r="4" fill="white" opacity="0.18"/><circle cx="207" cy="367" r="4" fill="white" opacity="0.18"/><circle cx="414" cy="320" r="4" fill="white" opacity="0.18"/><circle cx="303" cy="175" r="7" fill="white" opacity="0.18"/><circle cx="485" cy="367" r="2" fill="white" opacity="0.18"/><circle cx="200" cy="390" r="4" fill="white" opacity="0.18"/><circle cx="463" cy="277" r="7" fill="white" opacity="0.18"/><circle cx="485" cy="118" r="6" fill="white" opacity="0.18"/><circle cx="255" cy="252" r="5" fill="white" opacity="0.18"/><circle cx="499" cy="29" r="6" fill="white" opacity="0.18"/><circle cx="193" cy="340" r="3" fill="white" opacity="0.18"/><circle cx="159" cy="422" r="3" fill="white" opacity="0.18"/><circle cx="531" cy="87" r="5" fill="white" opacity="0.18"/><circle cx="508" cy="45" r="6" fill="white" opacity="0.18"/><ellipse cx="480" cy="330" rx="260" ry="90" fill="black" opacity="0.18"/>
+  <text x="515" y="325" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="215" font-weight="900" fill="white" opacity="0.08" transform="rotate(-12 515 325)">SM</text>
+  <text x="300" y="40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="5" fill="white" opacity="0.85">AS PS3 GAMING</text>
+    <text x="300" y="207" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="900" fill="white">Super Mario</text>
+    <text x="300" y="259" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="900" fill="white">Strikers</text>
+    <text x="300" y="345" text-anchor="middle" font-family="Tahoma, Arial, sans-serif" font-size="24" fill="#dbeafe" opacity="0.9">سوبر ماريو سترايكرز — Port على PS3</text>
+  <rect y="386" width="600" height="64" fill="black" opacity="0.38"/>
+  <text x="300" y="427" text-anchor="middle" font-family="Tahoma, Arial, sans-serif" font-size="23" font-weight="700" fill="white">رياضة  •  PS3</text>
+</svg>

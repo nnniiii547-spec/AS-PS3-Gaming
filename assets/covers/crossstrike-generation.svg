@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450" role="img" aria-label="CrossStrike Generation">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="hsl(160,72%,42%)"/>
+      <stop offset="0.55" stop-color="hsl(205,75%,22%)"/>
+      <stop offset="1" stop-color="hsl(255,70%,12%)"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#g)"/>
+  <circle cx="497" cy="211" r="6" fill="white" opacity="0.18"/><circle cx="348" cy="43" r="7" fill="white" opacity="0.18"/><circle cx="163" cy="162" r="3" fill="white" opacity="0.18"/><circle cx="392" cy="135" r="6" fill="white" opacity="0.18"/><circle cx="157" cy="64" r="3" fill="white" opacity="0.18"/><circle cx="78" cy="339" r="5" fill="white" opacity="0.18"/><circle cx="7" cy="422" r="7" fill="white" opacity="0.18"/><circle cx="139" cy="322" r="5" fill="white" opacity="0.18"/><circle cx="181" cy="266" r="3" fill="white" opacity="0.18"/><circle cx="479" cy="227" r="6" fill="white" opacity="0.18"/><circle cx="500" cy="338" r="2" fill="white" opacity="0.18"/><circle cx="238" cy="11" r="4" fill="white" opacity="0.18"/><circle cx="584" cy="441" r="2" fill="white" opacity="0.18"/><circle cx="318" cy="314" r="2" fill="white" opacity="0.18"/><circle cx="58" cy="281" r="3" fill="white" opacity="0.18"/><circle cx="535" cy="278" r="5" fill="white" opacity="0.18"/><circle cx="232" cy="89" r="4" fill="white" opacity="0.18"/><circle cx="41" cy="246" r="4" fill="white" opacity="0.18"/><circle cx="574" cy="409" r="3" fill="white" opacity="0.18"/><circle cx="49" cy="22" r="2" fill="white" opacity="0.18"/><circle cx="115" cy="101" r="3" fill="white" opacity="0.18"/><circle cx="290" cy="29" r="4" fill="white" opacity="0.18"/><circle cx="332" cy="358" r="6" fill="white" opacity="0.18"/><circle cx="78" cy="271" r="5" fill="white" opacity="0.18"/><circle cx="264" cy="275" r="5" fill="white" opacity="0.18"/><circle cx="547" cy="267" r="5" fill="white" opacity="0.18"/><ellipse cx="480" cy="330" rx="260" ry="90" fill="black" opacity="0.18"/>
+  <text x="515" y="325" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="215" font-weight="900" fill="white" opacity="0.08" transform="rotate(-12 515 325)">CG</text>
+  <text x="300" y="40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="5" fill="white" opacity="0.85">AS PS3 GAMING</text>
+    <text x="300" y="207" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="900" fill="white">CrossStrike</text>
+    <text x="300" y="259" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="900" fill="white">Generation</text>
+    <text x="300" y="345" text-anchor="middle" font-family="Tahoma, Arial, sans-serif" font-size="24" fill="#dbeafe" opacity="0.9">كروس سترايك — لعبة أونلاين على PS3</text>
+  <rect y="386" width="600" height="64" fill="black" opacity="0.38"/>
+  <text x="300" y="427" text-anchor="middle" font-family="Tahoma, Arial, sans-serif" font-size="23" font-weight="700" fill="white">شوتر  •  PS3</text>
+</svg>

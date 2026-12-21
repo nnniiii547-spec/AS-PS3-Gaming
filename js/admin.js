@@ -293,5 +293,117 @@
     resetForm(); renderList();
   });
 
+  /* ---------- النشر المباشر على GitHub ---------- */
+  const GH_OWNER = "nnniiii547-spec";
+  const GH_REPO = "AS-PS3-Gaming";
+  const GH_BRANCH = "main";
+  const GH_API = "https://api.github.com/repos/" + GH_OWNER + "/" + GH_REPO + "/contents/";
+
+  function b64encodeText(text) {
+    const bytes = new TextEncoder().encode(text);
+    let bin = "";
+    const CHUNK = 0x8000;
+    for (let i = 0; i < bytes.length; i += CHUNK) {
+      bin += String.fromCharCode.apply(null, bytes.subarray(i, i + CHUNK));
+    }
+    return btoa(bin);
+  }
+  function b64OfDataUrl(dataUrl) {
+    const comma = dataUrl.indexOf(",");
+    return comma >= 0 ? dataUrl.slice(comma + 1) : dataUrl;
+  }
+  async function ghPutFile(token, path, base64Content, message) {
+    const url = GH_API + path.split("/").map(encodeURIComponent).join("/") + "?ref=" + GH_BRANCH;
+    let sha = null;
+    const head = await fetch(url, { headers: { Authorization: "Bearer " + token, Accept: "application/vnd.github+json" } });
+    if (head.status === 200) {
+      const j = await head.json();
+      sha = j.sha || null;
+    } else if (head.status !== 404) {
+      const t = await head.text();
+      throw new Error("GitHub " + head.status + ": " + t.slice(0, 160));
+    }
+    const body = { message: message, content: base64Content, branch: GH_BRANCH };
+    if (sha) body.sha = sha;
+    const res = await fetch(GH_API + path.split("/").map(encodeURIComponent).join("/"), {
+      method: "PUT",
+      headers: { Authorization: "Bearer " + token, Accept: "application/vnd.github+json", "Content-Type": "application/json" },
+      body: JSON.stringify(body)
+    });
+    if (!res.ok) {
+      const t = await res.text();
+      throw new Error("GitHub " + res.status + ": " + t.slice(0, 200));
+    }
+    return res.json();
+  }
+  function coverDataOf(item) {
+    const local = localCover(item.id);
+    if (local) return local;
+    if (item && typeof item.cover === "string" && item.cover.indexOf("data:") === 0) return item.cover;
+    return "";
+  }
+  function buildPublishDataJs() {
+    const fixItem = (item) => {
+      const c = JSON.parse(JSON.stringify(item));
+      const local = coverDataOf(item);
+      if (local) c.cover = "assets/covers/" + item.id + ".jpg";
+      else if (c.cover && !/^https?:\/\//i.test(c.cover) && String(c.cover).indexOf("assets/") !== 0) delete c.cover;
+      if (!c.video) {
+        const mv = (window.AS_VIDEOS || {})[item.id];
+        if (mv) c.video = mv;
+      }
+      if (!c.video) delete c.video;
+      return c;
+    };
+    const pubGames = games.map(fixItem);
+    const pubApps = apps.map(fixItem);
+    const videos = {};
+    pubGames.concat(pubApps).forEach((it) => { if (it.video) videos[it.id] = it.video; });
+    const stamp = new Date().toLocaleString("ar");
+    return (
+      "/* AS PS3 Gaming — بيانات الموقع (منشورة من لوحة التحكم بتاريخ " + stamp + ") */\n" +
+      "window.AS_CONFIG = " + JSON.stringify(loadConfig(), null, 2) + ";\n\n" +
+      "window.SEED_GAMES = " + JSON.stringify(pubGames, null, 2) + ";\n\n" +
+      "window.SEED_APPS = " + JSON.stringify(pubApps, null, 2) + ";\n\n" +
+      "window.AS_VIDEOS = " + JSON.stringify(videos, null, 2) + ";\n"
+    );
+  }
+
+  const publishBtn = $("#publish-btn");
+  if (publishBtn) {
+    try {
+      const savedToken = localStorage.getItem("asps3_gh_token") || "";
+      if (savedToken) $("#gh-token").value = savedToken;
+    } catch (e) { /* تجاهل */ }
+    publishBtn.addEventListener("click", async () => {
+      const msg = $("#publish-msg");
+      const show = (text, ok) => {
+        msg.textContent = text;
+        msg.className = "note " + (ok ? "ok" : "err");
+        msg.hidden = false;
+      };
+      const token = ($("#gh-token").value || "").trim();
+      if (!token) { show("الصق توكن GitHub أولًا (Contents: Read and write لهذا المستودع فقط).", false); return; }
+      try { localStorage.setItem("asps3_gh_token", token); } catch (e) { /* تجاهل */ }
+      publishBtn.disabled = true;
+      show("جارٍ النشر على GitHub...", true);
+      try {
+        let uploaded = 0;
+        for (const item of games.concat(apps)) {
+          const local = coverDataOf(item);
+          if (!local) continue;
+          await ghPutFile(token, "assets/covers/" + item.id + ".jpg", b64OfDataUrl(local), "panel: cover " + item.id);
+          uploaded++;
+        }
+        await ghPutFile(token, "js/data.js", b64encodeText(buildPublishDataJs()), "panel: publish data.js");
+        show("تم النشر بنجاح" + (uploaded ? " (رفع " + uploaded + " صورة غلاف)" : "") + ". قد يستغرق ظهوره على المدونة دقيقة أو دقيقتين.", true);
+      } catch (err) {
+        show("فشل النشر: " + err.message + " — تأكد من أن التوكن له صلاحية Contents: Read and write على مستودع AS-PS3-Gaming.", false);
+      } finally {
+        publishBtn.disabled = false;
+      }
+    });
+  }
+
   renderList();
 })();

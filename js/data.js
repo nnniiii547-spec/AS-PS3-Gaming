@@ -1,4 +1,4 @@
-/* AS PS3 Gaming — بيانات الموقع (منشورة من لوحة التحكم بتاريخ 21‏/12‏/2026، 11:50:38 م) */
+/* AS PS3 Gaming — بيانات الموقع (منشورة من لوحة التحكم بتاريخ 21‏/12‏/2026، 11:52:00 م) */
 window.AS_CONFIG = {
   "siteName": "AS PS3 Gaming",
   "discordUrl": "https://discord.gg/4PJdgKeaM",

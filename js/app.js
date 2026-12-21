@@ -65,12 +65,17 @@
     .map((w) => w[0].toUpperCase()).join("") || "?";
   const validLinks = (g) => (g.links || []).filter((l) => l && l.url && l.url !== "#");
   /* الغلاف: صورة محلية مرفوعة من لوحة التحكم أولًا، ثم حقل cover، ثم assets/covers/<id>.jpg */
+  const GH_BASE = "https://nnniiii547-spec.github.io/AS-PS3-Gaming/";
+  function absAsset(p) {
+    if (!p || /^https?:|^data:|^blob:/.test(p)) return p;
+    return GH_BASE + String(p).replace(/^\.\//, "");
+  }
   function coverFor(g) {
     try {
       const local = localStorage.getItem("asps3_cover_" + g.id);
       if (local) return local;
     } catch (e) { /* تجاهل */ }
-    return g.cover || `assets/covers/${g.id}.jpg`;
+    return absAsset(g.cover || `assets/covers/${g.id}.jpg`);
   }
 
   function copyText(text) {
@@ -131,8 +136,8 @@
     return `<article class="card">
       <div class="cover" style="--h:${Number(g.hue) || 210}">
         <span class="initials" dir="ltr">${esc(initialsOf(g.title))}</span>
-        <img class="cover-img blur" src="${esc(coverSrc)}" alt="" aria-hidden="true" loading="lazy" onerror="this.remove()">
-        <img class="cover-img main" src="${esc(coverSrc)}" alt="${esc(g.title)}" loading="lazy" onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='assets/covers/${esc(g.id)}.svg'}else{this.remove()}">
+        <img class="cover-img blur" src="${esc(coverSrc)}" alt="" aria-hidden="true" loading="eager" decoding="async" onerror="this.remove()">
+        <img class="cover-img main" src="${esc(coverSrc)}" alt="${esc(g.title)}" loading="eager" decoding="async" onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='${GH_BASE}assets/covers/${esc(g.id)}.svg'}else{this.remove()}">
         <span class="badge${has ? " ok" : ""}">${has ? "الرابط جاهز" : "بانتظار الرابط"}</span>
         <button class="fav${favs.has(g.id) ? " on" : ""}" data-fav="${esc(g.id)}" aria-label="المفضلة" title="أضف إلى المفضلة">★</button>
       </div>
@@ -197,7 +202,7 @@
     const coverImg = $("#modal-cover-img");
     delete coverImg.dataset.fb;
     coverImg.onerror = () => {
-      if (!coverImg.dataset.fb) { coverImg.dataset.fb = "1"; coverImg.src = `assets/covers/${g.id}.svg`; }
+      if (!coverImg.dataset.fb) { coverImg.dataset.fb = "1"; coverImg.src = absAsset(`assets/covers/${g.id}.svg`); }
       else coverImg.hidden = true;
     };
     coverImg.src = coverFor(g);

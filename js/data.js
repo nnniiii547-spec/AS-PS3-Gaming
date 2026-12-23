@@ -1,4 +1,4 @@
-/* AS PS3 Gaming — بيانات الموقع (منشورة من لوحة التحكم بتاريخ 21‏/12‏/2026، 11:52:00 م) */
+/* AS PS3 Gaming — بيانات الموقع (منشورة من لوحة التحكم بتاريخ 23‏/12‏/2026، 7:49:22 م) */
 window.AS_CONFIG = {
   "siteName": "AS PS3 Gaming",
   "discordUrl": "https://discord.gg/4PJdgKeaM",
@@ -599,6 +599,27 @@ window.SEED_GAMES = [
         "url": "https://www.mediafire.com/file/wk5k3y9zhg663hc/Mafia_II_by_DandiGamez_Part_04.pkg/file",
         "size": "",
         "host": "MediaFire"
+      }
+    ]
+  },
+  {
+    "id": "black-qcfz",
+    "title": "Black",
+    "titleAr": "",
+    "genre": "شوتر",
+    "year": "",
+    "size": "3 GB",
+    "region": "ALL",
+    "players": "",
+    "cover": "assets/covers/black-qcfz.jpg",
+    "hue": 227,
+    "desc": "تشتاق للماضي و نفسك تلعب Black الي نزلت على ps2 \nعمل ليكم نسخة محسنة للPS3 بصيغة PKG   !! 🔥🚀",
+    "links": [
+      {
+        "label": "Mediafire",
+        "url": "https://www.mediafire.com/file/5srb3n41pum8nm4/BLACK_%5BPS2_Classics%5D_%5BSLUS00000%5D.pkg/file?action=check",
+        "size": "",
+        "host": ""
       }
     ]
   }
